@@ -87,7 +87,7 @@ svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.65;strok
 .hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1.02fr;align-items:center;gap:62px;padding:76px 0 100px}
 .hero h1{margin:26px 0 23px;font:400 clamp(54px,5.8vw,78px)/1.04 var(--serif);letter-spacing:-.04em;max-width:650px}
 .hero h1 em{color:var(--gold);font-style:italic}
-.title-period{color:#e4b85a}
+.hero h1 em{color:var(--gold);font-style:italic}.title-period{color:#e4b85a}
 .hero-lead{max-width:540px;color:#d4dae2;font-size:15px;line-height:1.9}
 .hero-actions{display:flex;align-items:center;gap:13px;flex-wrap:wrap;margin-top:32px}
 .hero-footnote{display:flex;gap:12px;align-items:center;margin-top:36px;color:#d7dce2}
@@ -595,7 +595,7 @@ svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.65;strok
   .quote-card p{font-size:16px}
   .form-card-top h3{font-size:24px}
 }
-@media(prefers-reduced-motion:reduce){
+.image-unavailable{background:linear-gradient(135deg,#f1e7d8,#d7c9b2)!important;min-height:120px}\n@media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
 }
