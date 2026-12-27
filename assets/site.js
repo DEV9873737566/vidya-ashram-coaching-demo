@@ -68,8 +68,8 @@ $('#enquiryForm').addEventListener('submit',e=>{
  'Message: '+(String(data.get('message')||'').trim()||'Please share the current details.')
  ].join('\n');
  $('#formFeedback').textContent='Opening WhatsApp with your draft. Review the message before sending.';
- const opened=window.open('https://wa.me/919716242676?text='+encodeURIComponent(message),'_blank','noopener,noreferrer');
- if(!opened)$('#formFeedback').textContent='Your browser blocked the new tab. Please use the WhatsApp contact link on this page.';
+ const opened=window.open('https://wa.me/919716242676?text='+encodeURIComponent(message),'_blank');
+ if(opened)opened.opener=null;else $('#formFeedback').textContent='Your browser blocked the new tab. Please use the WhatsApp contact link on this page.';
 });
 
 /* Public artwork lightbox */
@@ -146,7 +146,7 @@ $('#voiceInput').addEventListener('click',()=>{
 const dashboard=$('#dashboard'),publicSite=$('#publicSite'),chatLaunch=$('#chatLaunch');
 function showDashboard(on){
  dashboard.hidden=!on;publicSite.hidden=on;chatLaunch.hidden=on;closeChat();
- document.body.classList.toggle('no-scroll',on);window.scrollTo({top:0,behavior:'instant'});
+ document.body.classList.toggle('no-scroll',on);window.scrollTo({top:0,behavior:'auto'});
  if(on)initCharts();
 }
 $('#ownerPreview').addEventListener('click',()=>showDashboard(true));
