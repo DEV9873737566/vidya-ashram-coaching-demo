@@ -4,6 +4,10 @@ An image-led, responsive concept website for Vidya Ashram Coaching Center, Alipu
 
 > **Independent concept demo:** This is not the institute's official website and is not affiliated with or endorsed by the institute. Obtain written approval before representing or launching it as an authorised production website.
 
+## Design and experience — typography refinement
+
+The latest polish pass standardises the UI/body font family, enlarges supporting text and form controls, improves heading hierarchy, widens section spacing, and aligns mobile typography with the desktop scale. Existing institute-attributed artwork and page structure are retained.
+
 ## Design and experience
 
 - Editorial-inspired design system: deep pine green, warm ivory, terracotta accents, serif display type and restrained motion.
