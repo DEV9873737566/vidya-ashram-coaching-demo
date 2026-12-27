@@ -34,11 +34,21 @@ if(!reduced&&'IntersectionObserver'in window){
  $('.reveal').forEach(el=>el.classList.add('is-visible'));
 }
 
-/* Course enquiry shortcuts */
-$$('[data-enquire]').forEach(button=>button.addEventListener('click',()=>{
+/* Course enquiry shortcuts: map the descriptive card label to an actual form option. */
+$('[data-enquire]').forEach(button=>button.addEventListener('click',()=>{
  const select=$('#studentClass'),message=$('[name="message"]');
  const value=button.dataset.enquire;
- if(select){let option=Array.from(select.options).find(o=>o.text===value||o.value===value);if(!option&&value.includes('Classes 1–8'))option=Array.from(select.options).find(o=>o.text==='Classes 1–8');if(option)select.value=option.value;}
+ let target='';
+ if(value.startsWith('Classes 1–8'))target='Classes 1–8';
+ else if(value.startsWith('Classes 7–10'))target='Classes 7–10';
+ else if(value.startsWith('Classes 11–12'))target='Classes 11–12';
+ else if(value.startsWith('IIT-JEE / NEET'))target='IIT-JEE / NEET Foundation';
+ else if(value.startsWith('SSC GD / CHSL'))target='SSC GD / CHSL';
+ else if(value.startsWith('Home tuition'))target='Home Tuition';
+ if(select&&target){
+  let option=Array.from(select.options).find(o=>o.text===target||o.value===target);
+  if(option)select.value=option.value;
+ }
  if(message)message.value='I am interested in '+value+'. Please share the current details and demo availability.';
  $('#contact').scrollIntoView({behavior:reduced?'auto':'smooth'});
  setTimeout(()=>$('#enquiryForm [name="name"]').focus({preventScroll:true}),reduced?0:450);
