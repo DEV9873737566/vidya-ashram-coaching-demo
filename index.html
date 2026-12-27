@@ -288,6 +288,43 @@ a,button,input,select,textarea{font-family:var(--sans)}
   *,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
 }
 
+
+/* Preserve the original wide institute banner ratio in the hero collage. */
+.hero-photo{
+  width:74%;
+  height:auto;
+  aspect-ratio:5.91/1;
+  right:0;
+  top:19%;
+  overflow:hidden;
+  background:#f7f2e8;
+  border:7px solid #f4efe4;
+}
+.hero-photo img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  object-position:center;
+  filter:none;
+  background:#f7f2e8;
+}
+.hero-photo:after{display:none}
+.hero-photo-label{display:none}
+.hero-poster{width:36%;height:59%;left:1%;top:18%;padding:9px}
+.hero-stamp{bottom:0;left:8%}
+.hero-tag{right:-1%;top:4%}
+@media(max-width:760px){
+  .hero-photo{width:73%;height:auto;aspect-ratio:5.91/1;right:0;top:20%;border-width:5px}
+  .hero-poster{width:37%;height:57%;left:2%;top:17%;padding:6px}
+  .hero-stamp{left:8%;bottom:0}
+  .hero-tag{right:0;top:0}
+}
+@media(max-width:420px){
+  .hero-photo{width:73%;height:auto;aspect-ratio:5.91/1;right:0;top:20%}
+  .hero-poster{width:37%;height:57%;left:2%;top:17%}
+}
+
 </style>
 </head>
 <body>
