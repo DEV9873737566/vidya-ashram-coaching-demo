@@ -35,7 +35,7 @@ if(!reduced&&'IntersectionObserver'in window){
 }
 
 /* Course enquiry shortcuts: map the descriptive card label to an actual form option. */
-$('[data-enquire]').forEach(button=>button.addEventListener('click',()=>{
+document.querySelectorAll('[data-enquire]').forEach(button=>button.addEventListener('click',()=>{
  const select=$('#studentClass'),message=$('[name="message"]');
  const value=button.dataset.enquire;
  let target='';
