@@ -40,6 +40,254 @@
 @media(max-width:760px){.wrap{width:calc(100% - 36px)}.header{height:70px}.header-inner{width:calc(100% - 32px)}.menu-toggle{display:block;margin-left:auto}.nav{display:none;position:absolute;left:0;right:0;top:70px;background:#f8f5ed;padding:18px 25px 23px;border-bottom:1px solid var(--line);box-shadow:0 18px 25px #172b2711;flex-direction:column;align-items:flex-start;gap:18px}.nav.open{display:flex}.header-actions .header-call{display:none}.header-actions .btn{padding:11px 12px;font-size:9px}.hero{min-height:0}.hero-grid{grid-template-columns:1fr;padding:60px 0 62px;gap:12px}.hero h1{font-size:53px;max-width:600px}.hero-visual{height:350px;margin:0 -7px}.hero-photo{width:57%;height:88%;right:5%;top:5%}.hero-poster{width:31%;height:57%;top:13%;left:4%}.hero-stamp{width:85px;height:85px;font-size:15px;left:10%;bottom:0}.hero-tag{right:1%;top:1%;padding:10px 12px}.proof-grid{grid-template-columns:1fr 1fr;row-gap:18px;padding:22px 0}.proof-item{padding:0 10px;border:0}.proof-item:nth-child(odd){padding-left:0}.proof-num{font-size:23px}.section{padding:72px 0}.section-head{display:block;margin-bottom:29px}.section-lead{margin-top:16px}.intro-grid{grid-template-columns:1fr;gap:34px}.intro-image{height:350px;margin-right:18px}.image-note{right:-8px;top:17px}.intro-copy .section-title{font-size:42px}.ticks{gap:13px}.course-grid{grid-template-columns:1fr 1fr;gap:9px}.course-card{padding:18px 14px;min-height:300px}.course-card h3{font-size:21px}.course-card p{font-size:9px}.course-icon{width:40px;height:40px}.course-foot{align-items:start;flex-direction:column;gap:8px}.why-layout{grid-template-columns:1fr;gap:32px}.why-intro{position:static}.why-image{max-width:430px}.why-card{padding:22px 17px;min-height:180px}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:300px 180px 180px}.gallery-item:first-child{grid-column:span 2;grid-row:auto}.gallery-foot{display:block}.feedback-grid{grid-template-columns:1fr}.feedback-card{min-height:235px}.contact-grid{grid-template-columns:1fr;gap:30px}.faq-grid{grid-template-columns:1fr;gap:27px}.faq-question{font-size:18px}.footer-top{display:block}.footer-copy{margin:25px 0}.footer-bottom{display:block}.footer-bottom span{display:block;margin-top:8px}.dash-grid{grid-template-columns:1fr}.dash-side{display:flex;gap:5px;overflow:auto;padding:8px}.dash-side small{display:none}.dash-side button{white-space:nowrap;width:auto;margin:0}.dash-metrics{grid-template-columns:1fr 1fr}.dash-panels{grid-template-columns:1fr}.dash-wrap{width:calc(100% - 26px)}.chat-launch{right:13px;bottom:13px}.chat-panel{right:9px;bottom:70px}.mobile-only{display:block}}
 @media(max-width:420px){.brand-name{font-size:10px}.brand-symbol{width:39px;height:39px}.hero h1{font-size:45px}.hero-copy{font-size:12px}.hero-visual{height:310px}.hero-photo{width:58%}.hero-tag{font-size:8px}.hero-tag b{font-size:14px}.section-title{font-size:40px}.course-grid{grid-template-columns:1fr}.course-card{min-height:250px}.course-card h3{font-size:24px}.gallery-grid{grid-template-rows:260px 150px 150px}.form-card{padding:20px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.dash-metrics{gap:7px}.dash-metric{padding:12px}.dash-metric b{font-size:23px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+/* =========================================================
+   PREMIUM POLISH PASS — type scale, rhythm, consistency
+   Keeps the existing institute artwork and page structure.
+   ========================================================= */
+:root{
+  --sans:"Manrope",Arial,sans-serif;
+  --display:"Manrope",Arial,sans-serif;
+  --serif:"DM Serif Display",Georgia,serif;
+  --body-size:16px;
+  --body-leading:1.78;
+  --soft-shadow:0 18px 48px rgba(23,43,39,.09);
+}
+html{scroll-padding-top:94px}
+body{font-family:var(--sans);font-size:var(--body-size);line-height:var(--body-leading);letter-spacing:-.012em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+p{line-height:1.85}
+h1,h2,h3,h4{ text-wrap:balance }
+a,button,input,select,textarea{font-family:var(--sans)}
+:focus-visible{outline:3px solid #b75e49!important;outline-offset:3px!important}
+::selection{background:#d9b376;color:#172b27}
+.announcement{font-size:10.5px;line-height:1.5;letter-spacing:.13em;padding:11px 18px}
+.brand-name{font-size:13px;letter-spacing:.12em}
+.brand-sub{font-size:9.5px;letter-spacing:.14em}
+.nav a{font-size:12px;letter-spacing:.005em}
+.btn{font-size:11.5px;min-height:48px;padding:15px 22px;border-radius:5px;letter-spacing:.015em}
+.eyebrow,.overline{font-size:10px;letter-spacing:.17em;line-height:1.55}
+.hero-grid{gap:64px;padding-top:100px;padding-bottom:110px}
+.hero h1{font-size:clamp(54px,5.8vw,82px);line-height:1.08;letter-spacing:-.04em;margin:25px 0 25px;max-width:690px}
+.hero-copy{font-size:16px;line-height:1.9;max-width:520px}
+.hero-actions{gap:14px;margin-top:34px}
+.hero-note{font-size:11px;line-height:1.6;margin-top:40px}
+.hero-note strong{font-size:12px}
+.hero-photo-label small{font-size:10px;letter-spacing:.13em}
+.hero-photo-label b{font-size:27px;line-height:1.15}
+.hero-stamp{font-size:18px}
+.hero-tag{font-size:10px;line-height:1.5;padding:16px 20px;letter-spacing:.06em}
+.hero-tag b{font-size:18px;line-height:1.2}
+.proof-num{font-size:32px}
+.proof-copy{font-size:11px;line-height:1.65}
+.proof-copy b{font-size:12px;line-height:1.5}
+.section{padding:116px 0}
+.section-head{gap:54px;margin-bottom:54px}
+.section-title{font-size:clamp(42px,4.6vw,64px);line-height:1.12;letter-spacing:-.035em;margin-top:17px}
+.section-lead{font-size:15px;line-height:1.88;max-width:520px}
+.text-link{font-size:11.5px;padding-bottom:6px}
+.image-caption small{font-size:10px;letter-spacing:.13em}
+.image-caption b{font-size:29px;line-height:1.16}
+.image-note{font-size:11px;line-height:1.65;max-width:205px;padding:18px 22px}
+.intro-copy p{font-size:15px;line-height:1.9}
+.tick{font-size:13px;line-height:1.65;gap:12px}
+.tick i{font-size:16px}
+.tiny-note{font-size:10.5px;line-height:1.8}
+.course-grid{gap:18px}
+.course-card{padding:30px 26px 25px;min-height:330px;border-radius:6px}
+.course-index{font-size:10px;letter-spacing:.12em}
+.course-icon{width:52px;height:52px;font-size:27px}
+.course-card h3{font-size:28px;line-height:1.15;margin:27px 0 11px}
+.course-card p{font-size:13.5px;line-height:1.82;margin-bottom:18px}
+.course-meta{gap:7px}
+.course-meta span{font-size:10px;padding:7px 10px;line-height:1.4;border-radius:3px}
+.course-link{font-size:11px;gap:13px;margin-top:19px}
+.course-foot{font-size:10.5px;line-height:1.6;margin-top:34px;padding-top:20px}
+.why-card small{font-size:10px;letter-spacing:.14em}
+.why-card h3{font-size:28px;line-height:1.2}
+.why-card p{font-size:13.5px;line-height:1.85}
+.why-disclaimer{font-size:10px;line-height:1.75}
+.gallery-grid{gap:16px;grid-template-rows:250px 250px}
+.gallery-item{border-radius:5px;padding:14px}
+.gallery-item img{transition:transform .65s cubic-bezier(.2,.7,.2,1),filter .4s}
+.gallery-label{font-size:11px;line-height:1.6;letter-spacing:.04em;left:20px;bottom:18px}
+.gallery-label b{font-size:22px;line-height:1.2}
+.gallery-foot{gap:32px;margin-top:24px}
+.gallery-foot p{font-size:10px;line-height:1.8}
+.feedback-card .big{font-size:64px;line-height:1}
+.feedback-card h3{font-size:32px;line-height:1.16}
+.feedback-card p{font-size:13.5px;line-height:1.85}
+.contact-grid{gap:78px}
+.contact-copy p{font-size:14.5px;line-height:1.9}
+.contact-icon{width:39px;height:39px;font-size:16px}
+.contact-line{gap:16px;padding:17px 0}
+.contact-line b{font-size:12px;line-height:1.5}
+.contact-line small{font-size:11px;line-height:1.65;margin-top:5px}
+.form-head b{font-size:29px;line-height:1.2}
+.form-head small{font-size:10px;line-height:1.6}
+.field label{font-size:11px;line-height:1.55;margin-bottom:8px}
+.field input,.field select,.field textarea{font-size:14px;line-height:1.55;padding:15px 14px;border-radius:4px}
+.field textarea{min-height:118px}
+.consent{font-size:10.5px;line-height:1.7;gap:10px;margin:8px 0 20px}
+.form-feedback{font-size:11px;line-height:1.6}
+.form-note{font-size:10px;line-height:1.75}
+.faq-grid{gap:88px}
+.faq-question{font-size:23px;line-height:1.35;padding:23px 0}
+.faq-question span{font-size:19px}
+.faq-answer p{font-size:13.5px;line-height:1.85;padding:0 46px 20px 0}
+.faq-item.open .faq-answer{max-height:250px}
+.footer{padding:58px 0 28px}
+.footer-top{gap:50px;padding-bottom:42px}
+.footer-copy{font-size:11px;line-height:1.85;max-width:390px}
+.footer-links{gap:22px}
+.footer-links a{font-size:11px}
+.footer-bottom{font-size:10px;line-height:1.8;padding-top:23px}
+.chat-launch{font-size:12px;line-height:1.4;padding:15px 20px;right:24px;bottom:22px}
+.chat-head{padding:18px}
+.chat-head b{font-size:12px}
+.chat-head small{font-size:10px;line-height:1.5}
+.chat-safety{font-size:10px;line-height:1.65;padding:11px 14px}
+.bubble{font-size:12px;line-height:1.75;padding:12px 14px}
+.chat-quick{gap:7px;padding:0 14px 13px}
+.chat-quick button{font-size:10px;line-height:1.45;padding:8px 11px}
+.chat-input{padding:12px}
+.chat-input input{font-size:13px;padding:12px}
+.chat-input button{min-width:44px}
+.chat-mini{font-size:9px;padding:0 13px 11px}
+.chat-mini button{font-size:10px}
+.dash-back{font-size:11px;padding:11px 16px}
+.dash-side small{font-size:10px;letter-spacing:.12em}
+.dash-side button{font-size:12px;line-height:1.5;padding:13px 10px;border-radius:4px}
+.dash-content h1{font-size:36px;line-height:1.18}
+.dash-content>p{font-size:12px;line-height:1.75}
+.dash-metrics{gap:14px}
+.dash-metric,.dash-panel{padding:20px;border-radius:5px}
+.dash-metric small{font-size:11px;line-height:1.5}
+.dash-metric b{font-size:32px;line-height:1.15}
+.dash-metric em{font-size:10px;line-height:1.5}
+.dash-panels{gap:15px;margin-top:15px}
+.dash-panel h3{font-size:19px;line-height:1.3}
+.dash-panel>p{font-size:10px;line-height:1.7}
+.barcol small{font-size:9px}
+.source-row{font-size:11px;line-height:1.6}
+.lead-table table{font-size:11px}
+.lead-table th{font-size:10px}
+.status-pill{font-size:9px;padding:5px 8px}
+.dash-disclaimer{font-size:10px;line-height:1.8}
+.demo-alert{font-size:11px;line-height:1.7;padding:14px 17px}
+.menu-toggle{min-width:44px;min-height:44px}
+
+/* Shared consistency for controls, cards and section spacing */
+.course-card,.why-card,.feedback-card,.form-card,.dash-metric,.dash-panel,.faq-item{border-radius:6px}
+.field input:hover,.field select:hover,.field textarea:hover{border-color:#c2b7a5}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:#bd543f;box-shadow:0 0 0 3px rgba(189,84,63,.1)}
+.btn:hover,.chat-launch:hover{box-shadow:0 14px 30px rgba(23,43,39,.17)}
+.nav a{transition:color .2s ease,opacity .2s ease}
+.nav a:hover{color:var(--red)}
+.gallery-item:hover img{filter:saturate(1.04) contrast(1.02)}
+.section-head,.contact-grid,.faq-grid{align-items:start}
+@media(max-width:1000px){
+  .nav a{font-size:11px}
+  .header-actions .btn{font-size:10.5px;padding:12px 15px}
+  .section{padding:96px 0}
+  .hero-grid{gap:36px}
+  .course-card{padding:25px 21px}
+}
+@media(max-width:760px){
+  html{scroll-padding-top:76px}
+  body{font-size:15.5px}
+  .announcement{font-size:9.5px;letter-spacing:.09em;padding:10px 13px}
+  .header{height:74px}
+  .header-inner{width:calc(100% - 30px)}
+  .nav{top:74px;gap:17px;padding:20px 22px 24px}
+  .nav a{font-size:14px}
+  .header-actions .btn{font-size:10.5px;min-height:43px;padding:10px 12px}
+  .brand-name{font-size:11.5px}
+  .brand-sub{font-size:9px}
+  .hero-grid{grid-template-columns:1fr;padding:67px 0 75px;gap:15px}
+  .hero h1{font-size:clamp(46px,8.4vw,58px);line-height:1.08;margin:20px 0}
+  .hero-copy{font-size:15px;line-height:1.85}
+  .hero-note{font-size:10.5px;margin-top:28px}
+  .hero-visual{height:355px;margin:0 -5px}
+  .hero-photo-label small{font-size:9px}
+  .hero-photo-label b{font-size:23px}
+  .hero-tag{font-size:9px;padding:11px 13px}
+  .hero-tag b{font-size:15px}
+  .hero-stamp{width:82px;height:82px;font-size:14px}
+  .section{padding:78px 0}
+  .section-head{margin-bottom:30px;gap:20px}
+  .section-title{font-size:clamp(38px,7vw,48px);line-height:1.12}
+  .section-lead{font-size:14px;line-height:1.8;margin-top:14px}
+  .intro-copy p{font-size:14px}
+  .tick{font-size:12.5px}
+  .tiny-note{font-size:10px}
+  .course-grid{grid-template-columns:1fr;gap:12px}
+  .course-card{min-height:0;padding:24px 22px;border-radius:5px}
+  .course-card h3{font-size:26px;margin:20px 0 9px}
+  .course-card p{font-size:13px;line-height:1.8}
+  .course-meta span{font-size:9.5px}
+  .course-link{font-size:10.5px}
+  .why-card h3{font-size:25px}
+  .why-card p{font-size:13px}
+  .gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:290px 190px 190px;gap:10px}
+  .gallery-label{font-size:10px;left:13px;bottom:13px}
+  .gallery-label b{font-size:19px}
+  .gallery-foot p{font-size:9.5px}
+  .feedback-card .big{font-size:56px}
+  .feedback-card h3{font-size:27px}
+  .feedback-card p{font-size:12.5px}
+  .contact-grid,.faq-grid{grid-template-columns:1fr;gap:34px}
+  .contact-copy p{font-size:13.5px}
+  .contact-line b{font-size:11.5px}
+  .contact-line small{font-size:10.5px}
+  .form-head b{font-size:26px}
+  .field label{font-size:11px}
+  .field input,.field select,.field textarea{font-size:16px;padding:14px}
+  .consent{font-size:10px}
+  .faq-question{font-size:20px;padding:19px 0}
+  .faq-answer p{font-size:12.5px}
+  .footer-copy{font-size:10.5px}
+  .footer-links a{font-size:10.5px}
+  .footer-bottom{font-size:9.5px}
+  .chat-launch{right:13px;bottom:13px;font-size:11px;padding:13px 16px}
+  .chat-head b{font-size:11.5px}
+  .chat-head small{font-size:9.5px}
+  .chat-safety{font-size:9.5px}
+  .bubble{font-size:11.5px}
+  .chat-quick button{font-size:9.5px}
+  .chat-input input{font-size:16px}
+  .chat-mini{font-size:8.5px}
+  .dash-wrap{width:calc(100% - 28px)}
+  .dash-content h1{font-size:30px}
+  .dash-side button{font-size:11px;padding:11px 9px}
+  .dash-metrics{grid-template-columns:1fr 1fr;gap:9px}
+  .dash-metric{padding:14px}
+  .dash-metric small{font-size:10px}
+  .dash-metric b{font-size:26px}
+  .dash-metric em{font-size:9px}
+  .dash-panel h3{font-size:17px}
+  .dash-panel>p,.dash-disclaimer{font-size:9.5px}
+}
+@media(max-width:420px){
+  .wrap{width:calc(100% - 32px)}
+  .hero h1{font-size:44px}
+  .hero-copy{font-size:14px}
+  .hero-visual{height:300px}
+  .hero-photo{width:59%;height:87%}
+  .hero-poster{width:34%;height:55%}
+  .hero-tag{font-size:8.5px}
+  .hero-tag b{font-size:14px}
+  .hero-stamp{width:74px;height:74px;font-size:13px}
+  .section-title{font-size:38px}
+  .gallery-grid{grid-template-rows:250px 165px 165px}
+  .gallery-label b{font-size:17px}
+  .faq-question{font-size:18px}
+  .dash-metric b{font-size:24px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+
 </style>
 </head>
 <body>
