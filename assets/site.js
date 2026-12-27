@@ -22,18 +22,16 @@ if('IntersectionObserver'in window){
  navTargets.forEach(s=>navObserver.observe(s));
 }
 
-/* Motion: animate into view without hiding content when libraries are unavailable */
-if(!reduced&&window.gsap&&window.ScrollTrigger){
- gsap.registerPlugin(ScrollTrigger);
- gsap.from('.hero-copy > *',{y:18,opacity:.75,duration:.7,stagger:.08,ease:'power2.out',delay:.12});
- gsap.from('.hero-art > *',{y:20,opacity:.82,duration:.8,stagger:.08,ease:'power2.out',delay:.2});
- $$('.reveal').forEach(el=>{
-   gsap.fromTo(el,{y:18,opacity:.92},{y:0,opacity:1,duration:.55,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 91%',once:true}});
+/* Native scroll reveals — core content never depends on a third-party runtime */
+if(!reduced&&'IntersectionObserver'in window){
+ document.documentElement.classList.add('motion-ready');
+ const revealObserver=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-visible');revealObserver.unobserve(e.target)}}),{threshold:.08,rootMargin:'0px 0px -4% 0px'});
+ $('.reveal').forEach(el=>{
+  if(el.getBoundingClientRect().top<window.innerHeight*.94)el.classList.add('is-visible');
+  else revealObserver.observe(el);
  });
- gsap.to('.hero-art-backdrop',{y:-16,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:1}});
-}else if(!reduced&&'IntersectionObserver'in window){
- const revealObserver=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-visible');revealObserver.unobserve(e.target)}}),{threshold:.08});
- $$('.reveal').forEach(el=>revealObserver.observe(el));
+}else{
+ $('.reveal').forEach(el=>el.classList.add('is-visible'));
 }
 
 /* Course enquiry shortcuts */
@@ -177,21 +175,31 @@ $('#exportLeads').addEventListener('click',()=>{
  const blob=new Blob([csv],{type:'text/csv;charset=utf-8;'}),url=URL.createObjectURL(blob),a=document.createElement('a');
  a.href=url;a.download='vidya-ashram-sample-enquiries.csv';a.click();URL.revokeObjectURL(url);
 });
-let chartsReady=false,trendChart=null,sourceChart=null;
+let chartsReady=false;
+const chartPeriods={
+ '7':{labels:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],values:[4,7,5,9,6,11,8],max:14},
+ '30':{labels:['01–05','06–10','11–15','16–20','21–25','26–30'],values:[11,18,14,23,19,31],max:40},
+ '90':{labels:['Week 1','Week 2','Week 3','Week 4','Week 5','Week 6'],values:[26,31,28,37,34,42],max:50}
+};
+function renderTrend(period){
+ const spec=chartPeriods[String(period)]||chartPeriods['30'];
+ const left=68,right=710,top=34,bottom=178,span=right-left;
+ const points=spec.values.map((value,i)=>{
+  const x=left+(spec.values.length===1?0:(i/(spec.values.length-1))*span);
+  const y=bottom-(value/spec.max)*(bottom-top);
+  return {x,y,value,label:spec.labels[i]};
+ });
+ const pointString=points.map(p=>p.x.toFixed(1)+','+p.y.toFixed(1)).join(' ');
+ const areaPath='M'+points[0].x.toFixed(1)+' '+bottom+' L'+points.map(p=>p.x.toFixed(1)+' '+p.y.toFixed(1)).join(' L')+' L'+points[points.length-1].x.toFixed(1)+' '+bottom+' Z';
+ $('#chartLine').setAttribute('points',pointString);
+ $('#chartArea').setAttribute('d',areaPath);
+ $('#chartDots').innerHTML=points.map(p=>'<circle cx="'+p.x.toFixed(1)+'" cy="'+p.y.toFixed(1)+'" r="4"><title>'+p.label+': '+p.value+' enquiries</title></circle>').join('');
+ $('#chartLabels').innerHTML=points.map(p=>'<text x="'+p.x.toFixed(1)+'" y="222" text-anchor="middle">'+p.label+'</text>').join('');
+}
 function initCharts(){
  if(chartsReady)return;chartsReady=true;
- if(!window.Chart)return;
- const trend=$('#enquiryChart'),source=$('#sourceChart');
- const labels=['01–05','06–10','11–15','16–20','21–25','26–30'];
- trendChart=new Chart(trend,{type:'line',data:{labels,datasets:[{label:'Enquiries',data:[11,18,14,23,19,31],borderColor:'#a92f3f',backgroundColor:'rgba(169,47,63,.1)',fill:true,tension:.42,borderWidth:2.5,pointRadius:3,pointHoverRadius:5,pointBackgroundColor:'#fff',pointBorderColor:'#a92f3f'}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{backgroundColor:'#14233b',padding:11,displayColors:false}},scales:{x:{grid:{display:false},ticks:{color:'#7b8795',font:{family:'Manrope',size:9}}},y:{beginAtZero:true,grid:{color:'#edf0f3'},ticks:{color:'#7b8795',font:{family:'Manrope',size:9},stepSize:10}}}}});
- sourceChart=new Chart(source,{type:'doughnut',data:{labels:['Website','WhatsApp','Phone','Other'],datasets:[{data:[42,31,18,9],backgroundColor:['#a92f3f','#dfb95e','#53789e','#b8c2cc'],borderWidth:3,borderColor:'#fff',hoverOffset:5}]},options:{responsive:true,maintainAspectRatio:false,cutout:'72%',plugins:{legend:{display:false},tooltip:{backgroundColor:'#14233b',padding:10}}}});
- $('#dashPeriod').addEventListener('change',e=>{
-  const days=Number(e.target.value);
-  if(!trendChart)return;
-  trendChart.data.labels=days===7?['Mon','Tue','Wed','Thu','Fri','Sat','Sun']:days===90?['Week 1','Week 2','Week 3','Week 4','Week 5','Week 6']:labels;
-  trendChart.data.datasets[0].data=days===7?[4,7,5,9,6,11,8]:days===90?[26,31,28,37,34,42]:[11,18,14,23,19,31];
-  trendChart.update();
- });
+ renderTrend($('#dashPeriod').value);
+ $('#dashPeriod').addEventListener('change',e=>renderTrend(e.target.value));
 }
 $$('[data-dash-tab]').forEach(button=>button.addEventListener('click',()=>{
  $$('[data-dash-tab]').forEach(b=>b.classList.toggle('active',b===button));
