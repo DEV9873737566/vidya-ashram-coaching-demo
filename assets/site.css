@@ -344,6 +344,31 @@ svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.65;strok
 .lightbox-prev{left:22px}.lightbox-next{right:22px}
 .lightbox-close:hover,.lightbox-nav:hover{background:#ffffff30}
 
+/* Native SVG dashboard charts — no third-party chart runtime required */
+.chart-wrap{position:relative}
+.trend-chart{display:block;width:100%;height:100%;overflow:visible}
+.chart-gridlines line{stroke:#edf0f3;stroke-width:1}
+.chart-ylabels text,.chart-xlabels text{fill:#82909e;font:10px Manrope,Arial,sans-serif}
+.chart-area{fill:url(#trendFill)}
+.chart-line{fill:none;stroke:#a92f3f;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+#chartDots circle{fill:white;stroke:#a92f3f;stroke-width:2.5}
+.donut-wrap{height:175px;max-width:220px;margin:10px auto 6px}
+.donut-chart{display:block;width:100%;height:100%;overflow:visible}
+.donut-track{fill:none;stroke:#eef0f3;stroke-width:18}
+.donut-segment{fill:none;stroke-width:18;stroke-linecap:butt}
+.segment-a{stroke:#a92f3f}.segment-b{stroke:#dfb95e}.segment-c{stroke:#53789e}.segment-d{stroke:#b8c2cc}
+.donut-total{font:700 28px Manrope,Arial,sans-serif;fill:#14233b;text-anchor:middle}
+.donut-label{font:700 8px Manrope,Arial,sans-serif;letter-spacing:.1em;fill:#82909e;text-anchor:middle}
+.motion-ready .reveal{transition:opacity .55s ease,transform .55s cubic-bezier(.2,.7,.2,1)}
+.motion-ready .reveal:not(.is-visible){opacity:.9;transform:translateY(16px)}
+.motion-ready .reveal.is-visible{opacity:1;transform:none}
+.hero-copy>*,.hero-art>*{animation:heroIntro .7s both}
+.hero-copy>*{animation-delay:calc(var(--intro-index, 0) * 70ms)}
+.hero-copy>*:nth-child(2){--intro-index:1}.hero-copy>*:nth-child(3){--intro-index:2}.hero-copy>*:nth-child(4){--intro-index:3}.hero-copy>*:nth-child(5){--intro-index:4}
+.hero-art>*{animation-delay:120ms}
+@keyframes heroIntro{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.motion-ready .reveal{transition:none!important}.hero-copy>*,.hero-art>*{animation:none!important}}
+
 /* Owner workspace preview */
 .dashboard{min-height:100vh;background:#f4f6f8;color:var(--ink)}
 .dash-header{height:72px;padding:0 28px;display:flex;align-items:center;justify-content:space-between;background:#13233b;color:white}
