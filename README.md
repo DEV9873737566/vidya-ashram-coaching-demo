@@ -1,46 +1,53 @@
-# Vidya Ashram Coaching Center — premium concept demo
+# Vidya Ashram Coaching Center — premium concept website
 
-An image-led, responsive concept website for Vidya Ashram Coaching Center, Alipur, Delhi.
+A responsive, image-led independent concept demo for Vidya Ashram Coaching Center, Alipur, Delhi.
 
 > **Independent concept demo:** This is not the institute's official website and is not affiliated with or endorsed by the institute. Obtain written approval before representing or launching it as an authorised production website.
 
-## Design and experience — typography refinement
+## Experience
 
-The latest polish pass standardises the UI/body font family, enlarges supporting text and form controls, improves heading hierarchy, widens section spacing, and aligns mobile typography with the desktop scale. Existing institute-attributed artwork and page structure are retained.
+- Premium navy, warm-ivory, crimson and muted-gold design system.
+- Responsive sticky navigation, progress indicator, animated hero and section reveals.
+- Programme cards built from publicly advertised course areas.
+- Institute-attributed promotional artwork gallery with accessible lightbox.
+- Public review snapshot and transparent results section; no invented rankings or testimonials.
+- FAQ accordion and course-specific enquiry shortcuts.
+- Enquiry form opens a pre-filled WhatsApp draft only after explicit consent. It does not automatically send or store form data.
+- Local Hindi/English enquiry guide with optional browser-native speech input and spoken replies.
+- Owner workspace preview with Chart.js visualisations, searchable/filterable fictional leads and CSV export of sample data.
 
-## Design and experience
+## Libraries and assets
 
-- Editorial-inspired design system: deep pine green, warm ivory, terracotta accents, serif display type and restrained motion.
-- Responsive header, hero collage, proof strip, editorial intro, course cards, learning-approach section, official social artwork gallery, reviews/results transparency, FAQ accordion, contact form and footer.
-- Scroll reveals, responsive mobile navigation, smooth anchors and interactive FAQ.
-- Floating enquiry guide with deterministic public-information answers and optional browser-native speech input/replies.
-- Contact form opens a prefilled WhatsApp draft only after the visitor opts in; no automatic sending or server-side collection.
-- Owner workspace visual preview with charts, metrics and table clearly marked as fictional sample data.
+- GSAP 3.15.1 + ScrollTrigger for restrained entrance and scroll motion. GSAP is free for commercial use under its standard no-charge license.
+- Chart.js 4.6.4 (MIT) for sample dashboard charts.
+- Google Fonts: Manrope and DM Serif Display.
+- Promotional image URLs are linked from the institute's public LinkedIn and matching public social feed. Public visibility does not grant reuse rights; obtain written permission or replace with institute-supplied assets before production use.
 
-## Image provenance
+## Public information checked 27 December 2026
 
-The build uses assets attributed to the centre's own public LinkedIn company page and the matching `vidyaashramcoachingcenter` public social feed mirrored on Tumgik:
+- Public LinkedIn profile: https://in.linkedin.com/company/vidyaashramcoachingcenter
+- Matching social feed: https://www.tumgik.com/vidyaashramcoachingcenter
+- Google business listing lookup: https://www.google.com/maps/search/?api=1&query=Vidya+Ashram+Coaching+Center+Alipur+Delhi
+- Public listings and promotional material mention school subject support, Classes 7–12, primary/middle all-subject classes in older artwork, JEE/NEET foundation guidance, SSC GD/CHSL in an older flyer, home tuition, topic-by-topic explanations, doubt support, tests and study material. Public posts vary on class ranges and current programmes; verify current offerings with the institute.
+- Current public business listing snapshot: 4.9/5 from 28 reviews; Room No. 101, 1st Floor, Jaimal Market, opposite Dayal Market, Main Narela Road, Alipur, Delhi 110036; public phone +91 97162 42676.
+- The public LinkedIn profile states the institute was founded in 2020.
 
-- LinkedIn company page: https://in.linkedin.com/company/vidyaashramcoachingcenter
-- Public LinkedIn post: https://www.linkedin.com/posts/vidyaashramcoachingcenter_vidya-ashram-coaching-activity-7212016958202892288-hhdq
-- Public social feed mirror: https://www.tumgik.com/vidyaashramcoachingcenter
+Current fee chart, course duration, live batch availability, faculty credentials, detailed syllabus and verified exam-result records were not sufficiently confirmed. They are not invented here.
 
-The feed's promotional artwork contains the institute's name/logo, public contact numbers and address. No genuine classroom or faculty photographs were located in the feed; therefore none are fabricated or represented as real. Public visibility does not automatically grant copyright/re-use permission. Obtain written approval or replace imagery with files supplied by the institute before commercial launch. The current images are hotlinked from their public sources and may be removed or expire.
+## Demo boundaries and security
 
-## Information provenance and limits
+The enquiry guide is a deterministic FAQ prototype based on checked public information. It is not a live LLM connected to the institute or its private records. It does not store chat history on a server.
 
-- Public LinkedIn profile states Alipur, Delhi, and a 2020 founding year: https://in.linkedin.com/company/vidyaashramcoachingcenter
-- Public posts describe school-level Science/Mathematics, senior-school subject references, JEE/NEET foundation guidance, home tuition, tests, doubt support, study material and a free-demo promotion.
-- Public contact used as primary: +91 97162 42676.
-- Public address: Room 101, 1st Floor, Jaimal Market, opposite Dayal Market, Main Narela Road, Alipur, Delhi 110036.
-- A second number appears on older promotional materials but is not used as the primary contact; confirm it directly.
-- Current fees, schedules, batch sizes, full syllabus, active availability, faculty credentials and verified results were not independently confirmed. No student testimonials or results are invented.
-- Google listing/reviews: https://www.google.com/maps/search/?api=1&query=Vidya+Ashram+Coaching+Center+Alipur+Delhi
+The owner dashboard is a public visual preview. All metrics and lead records are fictional. It has no authentication or private database. A real owner portal needs server-side authentication, MFA, role-based authorization, database row-level security, audit logs, rate limits, secure sessions, secrets management, backups and monitoring. No website can be guaranteed unhackable.
 
-## Owner dashboard and security
-
-The dashboard is a public, read-only design preview with fictional sample metrics. It does not authenticate users, connect to a database, or handle real student records. GitHub Pages is static hosting and cannot secure private owner data. A production portal requires a server-side backend, strong authentication (preferably MFA), role-based authorisation, secure session handling, database row-level security, input validation, rate limiting, audit logs, backups, monitoring and managed secrets. No service can honestly guarantee that a system is unhackable.
+Do not enter real student or family data into this demo. Obtain institute approval and implement appropriate privacy protections before collecting any personal information.
 
 ## Run locally
 
-Open `index.html` in a modern browser. No build step or package installation is required.
+Open `index.html` in a modern browser. The page is static and has no build step. It uses CDN-hosted fonts and libraries; interactions requiring those libraries gracefully fall back to readable static content where possible.
+
+## Files
+
+- `index.html` — page structure and accessible content
+- `assets/site.css` — responsive design system and component styles
+- `assets/site.js` — navigation, gallery, FAQ, enquiry flow, AI-style guide and dashboard interactions
