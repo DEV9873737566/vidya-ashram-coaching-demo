@@ -7,20 +7,20 @@ A responsive, image-led independent concept demo for Vidya Ashram Coaching Cente
 ## Experience
 
 - Premium navy, warm-ivory, crimson and muted-gold design system.
-- Responsive sticky navigation, progress indicator, animated hero and section reveals.
-- Programme cards built from publicly advertised course areas.
+- Responsive sticky navigation and reading progress indicator.
+- Native browser scroll reveals and restrained CSS entrance motion.
+- Six programme cards based on publicly advertised learning areas.
 - Institute-attributed promotional artwork gallery with accessible lightbox.
 - Public review snapshot and transparent results section; no invented rankings or testimonials.
 - FAQ accordion and course-specific enquiry shortcuts.
 - Enquiry form opens a pre-filled WhatsApp draft only after explicit consent. It does not automatically send or store form data.
 - Local Hindi/English enquiry guide with optional browser-native speech input and spoken replies.
-- Owner workspace preview with Chart.js visualisations, searchable/filterable fictional leads and CSV export of sample data.
+- Owner workspace preview with native SVG charts, searchable/filterable fictional leads and CSV export of sample data.
 
-## Libraries and assets
+## Assets and implementation
 
-- GSAP 3.15.1 + ScrollTrigger for restrained entrance and scroll motion. GSAP is free for commercial use under its standard no-charge license.
-- Chart.js 4.6.4 (MIT) for sample dashboard charts.
 - Google Fonts: Manrope and DM Serif Display.
+- Core interactions, motion, and charts use native browser APIs and SVG. No third-party JavaScript runtime is required.
 - Promotional image URLs are linked from the institute's public LinkedIn and matching public social feed. Public visibility does not grant reuse rights; obtain written permission or replace with institute-supplied assets before production use.
 
 ## Public information checked 27 December 2026
@@ -28,7 +28,7 @@ A responsive, image-led independent concept demo for Vidya Ashram Coaching Cente
 - Public LinkedIn profile: https://in.linkedin.com/company/vidyaashramcoachingcenter
 - Matching social feed: https://www.tumgik.com/vidyaashramcoachingcenter
 - Google business listing lookup: https://www.google.com/maps/search/?api=1&query=Vidya+Ashram+Coaching+Center+Alipur+Delhi
-- Public listings and promotional material mention school subject support, Classes 7–12, primary/middle all-subject classes in older artwork, JEE/NEET foundation guidance, SSC GD/CHSL in an older flyer, home tuition, topic-by-topic explanations, doubt support, tests and study material. Public posts vary on class ranges and current programmes; verify current offerings with the institute.
+- Public listings and promotional material mention school subject support, primary/middle all-subject classes in older artwork, Science and Mathematics for Classes 7–10, senior-school subject references, JEE/NEET foundation guidance, SSC GD/CHSL in an older flyer, home tuition, topic-by-topic explanations, doubt support, tests and study material. Public posts vary on class ranges and current programmes; verify current offerings with the institute.
 - Current public business listing snapshot: 4.9/5 from 28 reviews; Room No. 101, 1st Floor, Jaimal Market, opposite Dayal Market, Main Narela Road, Alipur, Delhi 110036; public phone +91 97162 42676.
 - The public LinkedIn profile states the institute was founded in 2020.
 
@@ -44,10 +44,10 @@ Do not enter real student or family data into this demo. Obtain institute approv
 
 ## Run locally
 
-Open `index.html` in a modern browser. The page is static and has no build step. It uses CDN-hosted fonts and libraries; interactions requiring those libraries gracefully fall back to readable static content where possible.
+Open `index.html` in a modern browser. The page is static, has no build step, and requires no npm install.
 
 ## Files
 
 - `index.html` — page structure and accessible content
 - `assets/site.css` — responsive design system and component styles
-- `assets/site.js` — navigation, gallery, FAQ, enquiry flow, AI-style guide and dashboard interactions
+- `assets/site.js` — navigation, gallery, FAQ, enquiry flow, guide and dashboard interactions
