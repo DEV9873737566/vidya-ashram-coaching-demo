@@ -619,7 +619,8 @@ svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.65;strok
   .quote-card p{font-size:16px}
   .form-card-top h3{font-size:24px}
 }
-.image-unavailable{background:linear-gradient(135deg,#f1e7d8,#d7c9b2)!important;min-height:120px}\n@media(prefers-reduced-motion:reduce){
+.image-unavailable{background:linear-gradient(135deg,#f1e7d8,#d7c9b2)!important;min-height:120px}
+@media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
 }
