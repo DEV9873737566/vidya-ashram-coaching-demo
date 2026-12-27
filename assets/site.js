@@ -26,12 +26,12 @@ if('IntersectionObserver'in window){
 if(!reduced&&'IntersectionObserver'in window){
  document.documentElement.classList.add('motion-ready');
  const revealObserver=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-visible');revealObserver.unobserve(e.target)}}),{threshold:.08,rootMargin:'0px 0px -4% 0px'});
- $('.reveal').forEach(el=>{
+ document.querySelectorAll('.reveal').forEach(el=>{
   if(el.getBoundingClientRect().top<window.innerHeight*.94)el.classList.add('is-visible');
   else revealObserver.observe(el);
  });
 }else{
- $('.reveal').forEach(el=>el.classList.add('is-visible'));
+ document.querySelectorAll('.reveal').forEach(el=>el.classList.add('is-visible'));
 }
 
 /* Course enquiry shortcuts: map the descriptive card label to an actual form option. */
